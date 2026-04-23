@@ -1,0 +1,230 @@
+[
+  {
+    "id": "casa-bahia-sereno-01",
+    "title": "Casa frente al mar en Bahía Sereno",
+    "description": "Una residencia contemporánea ubicada a pocos pasos de la playa principal de Bahía Sereno, con fachada en piedra clara y grandes ventanales que capturan la brisa del océano durante todo el día. Los espacios sociales se conectan con una terraza cubierta y una piscina orientada al atardecer.\n\nEn el interior destacan techos de doble altura, pisos de madera natural y una cocina tipo isla con acabados en mármol. La suite principal cuenta con vestier, baño con bañera profunda y acceso privado al jardín trasero rodeado de vegetación tropical.",
+    "listing_type": "sale",
+    "price_usd": 685000,
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "area_m2": 320,
+    "address": "Av. Marítima 128",
+    "city": "Bahía Sereno",
+    "image_urls": [
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1600&q=80",
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1600&q=80",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1600&q=80",
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1600&q=80"
+    ],
+    "created_at": "2025-09-28T10:15:00.000Z"
+  },
+  {
+    "id": "apto-valle-aurora-02",
+    "title": "Apartamento luminoso en Valle Aurora",
+    "description": "Un apartamento moderno en el corazón de Valle Aurora, ideal para quienes buscan una inversión segura cerca de parques, cafeterías y estaciones de transporte público. El edificio cuenta con gimnasio, coworking y terraza común en el rooftop.\n\nLa unidad se entrega con acabados premium: pisos laminados, cocina integral, aire acondicionado central y ventanas de piso a techo que bañan cada habitación con luz natural.",
+    "listing_type": "sale",
+    "price_usd": 245000,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "area_m2": 92,
+    "address": "Calle 14 #22-48, Torre B",
+    "city": "Valle Aurora",
+    "image_urls": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=1600&q=80",
+      "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=1600&q=80",
+      "https://images.unsplash.com/photo-1605146769289-440113cc3d00?w=1600&q=80",
+      "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=1600&q=80"
+    ],
+    "created_at": "2025-09-15T12:00:00.000Z"
+  },
+  {
+    "id": "villa-puerto-celeste-03",
+    "title": "Villa familiar con piscina en Puerto Celeste",
+    "description": "Villa de dos niveles diseñada para la vida familiar, con amplios jardines, piscina privada y zona de BBQ. Ubicada en una calle tranquila de Puerto Celeste, a diez minutos del centro histórico y de la marina.\n\nLa planta baja integra sala, comedor y cocina en un solo espacio continuo. El segundo piso alberga cuatro habitaciones, todas con closets empotrados, y una sala de estar adicional perfecta para convertir en estudio o sala de juegos.",
+    "listing_type": "sale",
+    "price_usd": 520000,
+    "bedrooms": 4,
+    "bathrooms": 4,
+    "area_m2": 280,
+    "address": "Circunvalar Los Almendros 45",
+    "city": "Puerto Celeste",
+    "image_urls": [
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1600&q=80",
+      "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=1600&q=80",
+      "https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1600&q=80",
+      "https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=1600&q=80"
+    ],
+    "created_at": "2025-08-30T09:30:00.000Z"
+  },
+  {
+    "id": "loft-monte-alba-04",
+    "title": "Loft minimalista en Monte Alba",
+    "description": "Loft de estilo escandinavo en el barrio creativo de Monte Alba, pensado para quien valora la simplicidad y la luz. Paletas neutras, muebles empotrados y un gran ventanal con vista a las colinas definen el carácter del espacio.\n\nIncluye cocina americana totalmente equipada, closet walk-in y una pequeña terraza privada donde cabe una mesa para dos. Ideal como primera vivienda o pied-à-terre.",
+    "listing_type": "sale",
+    "price_usd": 178000,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "area_m2": 58,
+    "address": "Carrera 7 #118-20, Apto 501",
+    "city": "Monte Alba",
+    "image_urls": [
+      "https://images.unsplash.com/photo-1551361415-69c87624334f?w=1600&q=80",
+      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=1600&q=80",
+      "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=1600&q=80",
+      "https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?w=1600&q=80"
+    ],
+    "created_at": "2025-08-12T14:45:00.000Z"
+  },
+  {
+    "id": "casa-costa-dorada-05",
+    "title": "Casa mediterránea en Costa Dorada",
+    "description": "Propiedad de inspiración mediterránea con arcadas de estuco blanco, tejas de barro y patios interiores sembrados de olivos. Construida en un lote esquinero de 600 m² en una zona exclusiva de Costa Dorada.\n\nSus tres niveles alojan cinco habitaciones, estudio con biblioteca, cava, gimnasio y piscina climatizada. Los acabados incluyen pisos de piedra natural, carpintería en roble y domótica integrada para iluminación, clima y seguridad.",
+    "listing_type": "sale",
+    "price_usd": 810000,
+    "bedrooms": 5,
+    "bathrooms": 5,
+    "area_m2": 420,
+    "address": "Calle del Mirador 3",
+    "city": "Costa Dorada",
+    "image_urls": [
+      "https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=1600&q=80",
+      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=1600&q=80",
+      "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1600&q=80",
+      "https://images.unsplash.com/photo-1600585154363-67eb9e2e2099?w=1600&q=80",
+      "https://images.unsplash.com/photo-1600585152220-90363fe7e115?w=1600&q=80"
+    ],
+    "created_at": "2025-07-22T11:00:00.000Z"
+  },
+  {
+    "id": "apto-ciudad-verdena-06",
+    "title": "Apartamento céntrico en Ciudad Verdeña",
+    "description": "Apartamento compacto y eficiente en un edificio remodelado del centro de Ciudad Verdeña. Rodeado de librerías, mercados y rutas de ciclovía, es una opción perfecta para profesionales que buscan moverse sin auto.\n\nLa distribución aprovecha cada metro: sala-comedor con ventanal al parque, cocina abierta con barra, habitación principal con closet empotrado y un balcón largo donde caben macetas y una silla de lectura.",
+    "listing_type": "sale",
+    "price_usd": 139000,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "area_m2": 68,
+    "address": "Av. Central 1020, Apto 803",
+    "city": "Ciudad Verdeña",
+    "image_urls": [
+      "https://images.unsplash.com/photo-1600607688969-a5bfcd646154?w=1600&q=80",
+      "https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=1600&q=80",
+      "https://images.unsplash.com/photo-1600047509358-9dc75507daeb?w=1600&q=80"
+    ],
+    "created_at": "2025-07-05T16:20:00.000Z"
+  },
+  {
+    "id": "estudio-valle-aurora-07",
+    "title": "Estudio moderno en Valle Aurora",
+    "description": "Estudio totalmente amoblado en un edificio nuevo de Valle Aurora, pensado para estancias largas. El arriendo incluye servicios básicos, internet de alta velocidad y acceso al lounge común del edificio.\n\nEl espacio combina zona de descanso, escritorio y cocineta en un layout abierto, con un baño separado y una pequeña terraza con vista a la montaña. Libre de humo y sin mascotas.",
+    "listing_type": "rent",
+    "price_usd": 780,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "area_m2": 38,
+    "address": "Calle 10 #8-15, Apto 302",
+    "city": "Valle Aurora",
+    "image_urls": [
+      "https://images.unsplash.com/photo-1600566753104-685f4f24cb4d?w=1600&q=80",
+      "https://images.unsplash.com/photo-1583845112203-29329902332e?w=1600&q=80",
+      "https://images.unsplash.com/photo-1598928636135-d146006ff4be?w=1600&q=80"
+    ],
+    "created_at": "2025-10-02T08:00:00.000Z"
+  },
+  {
+    "id": "casa-bahia-sereno-08",
+    "title": "Casa de playa con acceso privado en Bahía Sereno",
+    "description": "Casa de veraneo en primera línea de Bahía Sereno con acceso directo a una playa semi-privada. Ideal para quienes buscan una estancia prolongada con todo listo para disfrutar el mar desde el primer día.\n\nLa propiedad incluye cuatro habitaciones, dos de ellas con vista frontal al océano, terraza con hamacas, cocina exterior y lavandería independiente. Se entrega amoblada y con servicio de mantenimiento de piscina incluido.",
+    "listing_type": "rent",
+    "price_usd": 3200,
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "area_m2": 260,
+    "address": "Sendero del Mar 7",
+    "city": "Bahía Sereno",
+    "image_urls": [
+      "https://images.unsplash.com/photo-1605276373954-0c4a0dac5b12?w=1600&q=80",
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=1600&q=80",
+      "https://images.unsplash.com/photo-1572120360610-d971b9d7767c?w=1600&q=80",
+      "https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=1600&q=80"
+    ],
+    "created_at": "2025-09-20T13:40:00.000Z"
+  },
+  {
+    "id": "apto-puerto-celeste-09",
+    "title": "Apartamento con vista al puerto en Puerto Celeste",
+    "description": "Apartamento en un edificio boutique de Puerto Celeste, con ventanales panorámicos sobre la marina y el canal. A tres cuadras del malecón y rodeado de restaurantes locales.\n\nDistribuido en dos habitaciones, estudio, dos baños completos y una amplia sala social que se abre al balcón. El arriendo incluye una parqueadero cubierto y acceso a la terraza común del piso 20.",
+    "listing_type": "rent",
+    "price_usd": 1650,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "area_m2": 110,
+    "address": "Av. del Puerto 221, Apto 1402",
+    "city": "Puerto Celeste",
+    "image_urls": [
+      "https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=1600&q=80",
+      "https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?w=1600&q=80",
+      "https://images.unsplash.com/photo-1599427303058-f04cbcf4756f?w=1600&q=80",
+      "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?w=1600&q=80"
+    ],
+    "created_at": "2025-09-08T15:10:00.000Z"
+  },
+  {
+    "id": "loft-monte-alba-10",
+    "title": "Loft industrial en Monte Alba",
+    "description": "Antigua bodega textil reconvertida en loft de gran altura, conservando muros originales en ladrillo, vigas metálicas expuestas y pisos de concreto pulido. Un espacio versátil para vivir y trabajar.\n\nIncluye mezzanine con área de descanso, dos baños, cocina abierta con barra de concreto y espacio amplio para escritorio o taller creativo. Se aceptan mascotas previa conversación con el propietario.",
+    "listing_type": "rent",
+    "price_usd": 1200,
+    "bedrooms": 1,
+    "bathrooms": 2,
+    "area_m2": 110,
+    "address": "Calle del Taller 56",
+    "city": "Monte Alba",
+    "image_urls": [
+      "https://images.unsplash.com/photo-1588854337221-4cf9fa96059c?w=1600&q=80",
+      "https://images.unsplash.com/photo-1586105251261-72a756497a11?w=1600&q=80",
+      "https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?w=1600&q=80",
+      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?w=1600&q=80"
+    ],
+    "created_at": "2025-08-25T10:50:00.000Z"
+  },
+  {
+    "id": "casa-costa-dorada-11",
+    "title": "Casa con jardín en Costa Dorada",
+    "description": "Casa familiar en un sector residencial tranquilo de Costa Dorada, a diez minutos en auto de la playa. Rodeada de jardines maduros con árboles frutales y una pequeña huerta.\n\nTres habitaciones, dos baños completos, estudio, sala con chimenea y una cocina grande abierta al comedor. Incluye cuarto de servicio independiente, lavandería y dos parqueaderos cubiertos. Se entrega parcialmente amoblada.",
+    "listing_type": "rent",
+    "price_usd": 2900,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "area_m2": 220,
+    "address": "Calle de los Naranjos 18",
+    "city": "Costa Dorada",
+    "image_urls": [
+      "https://images.unsplash.com/photo-1615529182904-14819c35db37?w=1600&q=80",
+      "https://images.unsplash.com/photo-1560184897-ae75f418493e?w=1600&q=80",
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1600&q=80",
+      "https://images.unsplash.com/photo-1613977257363-707ba9348227?w=1600&q=80",
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1600&q=80"
+    ],
+    "created_at": "2025-08-05T11:25:00.000Z"
+  },
+  {
+    "id": "apto-ciudad-verdena-12",
+    "title": "Apartamento amoblado en Ciudad Verdeña",
+    "description": "Apartamento listo para habitar en un edificio moderno del distrito financiero de Ciudad Verdeña. Ideal para profesionales en traslado, con contrato flexible desde seis meses.\n\nAmoblado con muebles de diseño, ropa de cama, menaje completo de cocina y smart TV. Incluye servicios de administración, vigilancia 24/7, gimnasio, piscina y zona de coworking dentro del edificio.",
+    "listing_type": "rent",
+    "price_usd": 950,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "area_m2": 54,
+    "address": "Carrera 11 #95-42, Apto 1105",
+    "city": "Ciudad Verdeña",
+    "image_urls": [
+      "https://images.unsplash.com/photo-1598928506311-c55ded91a20c?w=1600&q=80",
+      "https://images.unsplash.com/photo-1600573472592-401b489a3cdc?w=1600&q=80",
+      "https://images.unsplash.com/photo-1600121848594-d8644e57abab?w=1600&q=80",
+      "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?w=1600&q=80"
+    ],
+    "created_at": "2025-07-14T09:05:00.000Z"
+  }
+]
